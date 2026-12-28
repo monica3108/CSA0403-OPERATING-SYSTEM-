@@ -1,0 +1,2222 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 10
+/Kids [ 4 0 R 9 0 R 17 0 R 23 0 R 30 0 R 36 0 R 43 0 R 48 0 R 55 0 R 61 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+/Outlines 13 0 R
+>>
+endobj
+4 0 obj
+<<
+/Contents 5 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+[ 15 0 R 16 0 R ]
+endobj
+6 0 obj
+<<
+/F1 7 0 R
+/F1-0 14 0 R
+/F2 8 0 R
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/Contents 10 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+10 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 427
+>>
+stream
+Gar'$:JZTs(l.R-MViD+Y-pSg3NCJO0U^*DH>-Ji.">i5[d;c',+;45/`H*onE[tWrF")ZG/-Ir]4V<`UStt+P+m3?;\=FHF%(gM:;m($E6<4;n:*<<BOEVZQ%V_s9>m?>`[!q!@I^k@V^^1%D3Si4)V_T@]!HWo=b]8r:WOIh+"3H6:DYu31Qj&`\Al4]=sLcFf_EsG/a8cJ'8#_,VuF';9_'H6+?:69KN6GGO$igdX"<%r;Bk^++H\>reT0ZtM0jYCs6u*qBZ_]PENlgE`&lqp.m%20U<N&$4Qp1AA(,1b\^a4+g06DIe&I=OB;,/B3o(8-m.UraQ`_3Ps6=h%%V+tOk[!RBYr9`dX3Arh!%Mi;bZ!QqYc?.>]IHY9RSpQ.DWm<q]gXgP'A6hK(u/Ge5V0=Ng6*tMRg@D#l'%:I~>
+endstream
+endobj
+11 0 obj
+<<
+/D [ 4 0 R /Fit ]
+/S /GoTo
+>>
+endobj
+12 0 obj
+<<
+/A 11 0 R
+/Title (Task 8)
+/Parent 13 0 R
+/Count 0
+/Next 26 0 R
+>>
+endobj
+13 0 obj
+<<
+/First 12 0 R
+/Count 5
+/Last 64 0 R
+>>
+endobj
+14 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+15 0 obj
+<<
+/Length 6010
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.501961 .501961 .501961 rg
+BT 1 0 0 1 48.18898 25.51181 Tm (CSA04 Operating Systems \177 Task 8) Tj T* ET
+BT 1 0 0 1 521.7346 25.51181 Tm (Page 1) Tj T* ET
+Q
+q
+1 0 0 1 54.18898 769.5354 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 4 Tm /F2 17 Tf 21 TL 113.0843 0 Td (CSA04 \226 OPERATING SYSTEMS) Tj T* -113.0843 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 747.5354 cm
+q
+.501961 .501961 .501961 rg
+BT 1 0 0 1 0 4 Tm /F1 10 Tf 14 TL 101.0838 0 Td (ASSIGNMENT 1 \177 TASK 8: Evaluate CPU States and Protection) Tj T* -101.0838 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 721.5354 cm
+q
+.933333 .956863 .980392 rg
+n -7 -7 500.8976 26 re f*
+Q
+q
+BT 1 0 0 1 0 3 Tm 12 TL /F2 9 Tf 0 0 0 rg (Scenario:) Tj /F1 9 Tf ( Smart Metro Rail Network) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 704.5354 cm
+q
+BT 1 0 0 1 0 2 Tm 10 TL /F2 8 Tf 0 0 0 rg (Student name:) Tj /F1 8 Tf ( ____________________  ) Tj (  ) Tj /F2 8 Tf (Register number:) Tj /F1 8 Tf ( ____________________) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 696.5354 cm
+Q
+q
+1 0 0 1 54.18898 669.5354 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 3 Tm /F2 14 Tf 17 TL (1. User mode and kernel mode) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 611.5354 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 42.8 Tm /F1 9.2 Tf 13 TL (Modern processors support privilege levels. User mode restricts ordinary applications from executing privileged) Tj T* (instructions or directly controlling hardware. Kernel mode allows the operating-system kernel to perform protected) Tj T* (operations such as configuring memory management, handling devices and controlling interrupts. A hardware) Tj T* (mode/privilege bit records the current execution level.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 584.5354 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 3 Tm /F2 14 Tf 17 TL (2. Privileged instructions) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 539.5354 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 29.8 Tm /F1 9.2 Tf 13 TL (Instructions that can alter critical machine state\227such as disabling interrupts, changing page tables or halting the) Tj T* (processor\227are restricted to privileged execution. If a user program attempts such an operation, the processor raises an) Tj T* (exception or trap and the OS handles it.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 512.5354 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 3 Tm /F2 14 Tf 17 TL (3. Interrupts, traps and timer interrupts) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 480.5354 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 16.8 Tm /F1 9.2 Tf 13 TL (\177 An interrupt is an event that requests CPU attention, often from a hardware device such as a sensor or network) Tj T* (controller.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 448.5354 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 16.8 Tm /F1 9.2 Tf 13 TL (\177 A trap/exception is a synchronous event caused by the currently executing instruction, such as a system call or invalid) Tj T* (memory access.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 416.5354 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 16.8 Tm /F1 9.2 Tf 13 TL (\177 A timer interrupt occurs periodically and allows the OS scheduler to regain control, update time accounting and switch) Tj T* (tasks.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 384.5354 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 16.8 Tm /F1 9.2 Tf 13 TL (For the metro, the train-control system must use bounded interrupt handling and carefully controlled priorities. The) Tj T* (safety design must ensure that non-critical work cannot block the brake-control task.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 357.5354 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 3 Tm /F2 14 Tf 17 TL (4. Why disabling interrupts is dangerous) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 312.5354 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 29.8 Tm /F1 9.2 Tf 13 TL (If every program could disable interrupts or halt the processor, an ordinary program could prevent the OS from) Tj T* (responding to sensor events, timers or other critical hardware. The train-control system could miss a hazard notification.) Tj T* (Therefore, only trusted kernel code should perform these operations, and critical sections must be short and verified.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 285.5354 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 3 Tm /F2 14 Tf 17 TL (5. Memory protection) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 227.5354 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 42.8 Tm /F1 9.2 Tf 13 TL (Base-and-limit hardware can define the permitted address range for a process: accesses outside the range cause a) Tj T* (protection fault. Modern systems commonly use paging. Each process has page tables that map virtual addresses to) Tj T* (physical memory with read, write and execute permissions. The memory-management unit checks these permissions) Tj T* (on each access, preventing one process from reading or overwriting another process's protected memory.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 200.5354 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 3 Tm /F2 14 Tf 17 TL (6. Alternative: polling versus interrupt-driven sensor input) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 142.5354 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 42.8 Tm /F1 9.2 Tf 13 TL (With polling every 5 ms, a hazard arriving just after a poll may wait almost 5 ms before it is noticed, before processing) Tj T* (and actuation time are added. With an interrupt latency of approximately 20 microseconds \(0.02 ms\), notification can be) Tj T* (much faster, assuming the stated latency is guaranteed under worst-case conditions. Polling also consumes CPU time) Tj T* (repeatedly checking for events, even when no event occurs.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 84.53543 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 42.8 Tm /F1 9.2 Tf 13 TL (Polling can be simple and predictable in a tightly controlled loop, but it risks consuming processor time and power.) Tj T* (Interrupt-driven input is generally more efficient for event-driven sensors, provided interrupt priorities, latency and) Tj T* (handler execution are bounded. The complete response path\227not just interrupt latency\227must be verified against the 5) Tj T* (ms requirement.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 57.53543 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 3 Tm /F2 14 Tf 17 TL (7. Conclusion) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+endstream
+endobj
+16 0 obj
+<<
+/Length 230
+>>
+stream
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 115.973 706.5594 Tm
+(S Monica) Tj
+T*
+ET
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 282.285 706.5594 Tm
+(1972260026) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+17 0 obj
+<<
+/Contents 18 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 19 0 R
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+18 0 obj
+[ 28 0 R 29 0 R ]
+endobj
+19 0 obj
+<<
+/F1 20 0 R
+/F1-0 27 0 R
+/F2 21 0 R
+/F3 22 0 R
+>>
+endobj
+20 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+21 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+22 0 obj
+<<
+/BaseFont /Courier
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+23 0 obj
+<<
+/Contents 24 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 19 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+24 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 1917
+>>
+stream
+Gatm;CN%rs(B*Z.EFBu?SOs;^OV6?S"`3pa@Q.u/dI*@B=H(=``.jdjAqk>b+THl9*D2RWfPhTSD2T+k^@/UF`Y!q"M>V#6&7*WHeZTQR1!Nc6,salhJ'p"AZ]Ab2Q&HOM@(L\,Ug]K`,C4SnCK?77erqY@Z7O<M:4kB\ZA@WP?/3*)$5<92Pt&8UXm+ZTFgA9ZLh8H3$i>MG9:GlLo9\h.aBTWR_/,9.:X-QfCJ"&Y`kN)XTT\XcR&85uU^==iHh#\.Pr=V@:6ogP&SIdR57KeF2.f/"5$n1KTihs&&o[k(54@<5&?\oTb?@fK>/-]b^/&\37lhCClZ3p(iJ=3?iP@a4r<KJYUIW;05s5/_nbaO/5lO1LbNk@qKiZc%Yn;^s.a^e__""%(SWE"4RQk]8%k<2Ml:6bj8i`mo*koY]#FaTEh04e#YJP&a,Zfn^o0QPN0C8F4Lgl"7+BlI'0qq,qg>(_(N3>);#u?a".D&]\o<4A6>s@!-G2s$<h7aD<l"-L\mR=d<nWX3^?2mt?KsZ#C0c1eXUY@"d:YIe>G/BGq??3Zf>[3j9gdp$7Koum`^H;n\3#f[1nLOre*]=Ab.%3k/$7=54(/>se2l'"Uh&,bMVg@L!Rg/N.VcFR`53^A#SKjh#6@YeF&K>=[X-8&T%k3tFs7>m$1jMo&m4j`Y6$RoJSd/]f+V@.OOG.,($EnJ5W+6E<nm3UKnl^.3E&/p'%i',g&9D]^n6A?/,W]\]A(cS>_TDXr,7nK`X:q5pmu$t+8)t6*]6?K#S'"oLL"l)Z3`@Ul-S71oUT%=$8o2>1?oh@HP*WBb*@qK8g=0W".SEuS?%#MWep#P-%g$44bSZ%n6U6FhG?f5B"K(t?X#E*B!W=GsbEU3\H\"oQLj<1QnfDLrZjWiQ#L[@YI^.F'C!#XPYJI2/q\iWC>CE4>JV64;'?ahRLi"B[%WQb%.jGBj-C<cF&*N.i-0cCE7X+/-3R'u!BFZ3]$#6D2h+?1^'l9;uJn/:&qf&R420pbl6pRSbV*\4%a1eYh`pZkoaO\ZGYLULkI1$Y$'",@?rS"DklO"lVNCJ1OqQ>mdGJhFdg20S8;Tl2DOc`sC%MQF2ej^#7BO?Yu"hTdN(g[lKi^fdl9]HJ\<jnA^-_Z<)1u\TO:nn@EFb?O5C)&iqj!bH>Ii%KG"1kKu0ad$sb3s\k0jX+Tm?EQrpJ0/-2C0M6gKFCKc.2Ct-L(0U3DAG1k4"7;qX#2t/`;t"_QtU>L$lD5d\j,0CD`,:M=1E-'d_N&d\A`Oh3gV3365?H*r2W`@%rC:`FV;a-oj!\C%aaX45JF.;P$O,R/DIf_9qTXE3F&ss.G6h]lM2eW=#CPEaZhk\O"*]bL\qu!(g>jd:=jA[8q>2I_#1iq8@GW7naTD'V:PeV;u<d=t=IB(/LUsYXLSp!r@>aeZGtbriM5TQ*Tb%YL":3+"X7PkpW$TUE%>#6[HY+3UKX2a:4if-GaL?_DgC4M4SAG3.D8]!$XEJP[+<W[&eE?_,B/u6+5ab<S&da3!dN5F)PFUPh"42'h2@M(JNk$:WQf/Y5p?<JaHn'W7#'Se<+r$5q+a2s#k7Q!Y(f2h9%BiX]@o?m$PMg1u##10lZ?XZ3)pY@6L8PNOBk7#L@4_PdW8Gla/s%Ymij(+Ns0Z6tnPWP^m0#3ckU0p_//Z7iejI.6.q]S^59ZH2.AnVG4A2O*kO?h.Tg<kh<M9D;b*>F["cBJioT9;nco',`gWdU@F1l0qUatc_^sdAYR^JDte7E7Hje.+(=L\r.gLgp(E<SEBgm0fnsL,QA2r^'M\W_qr8#*]rS#m-$PRH_`Ydo`Oo&k7dtmP4f`#W&M(59[+dG3(dUAP0BLQ+Ach/gf\+>iN;85@`;V[FH8FFC\cZBrgs#e>^uWC6db4X#MkCGM~>
+endstream
+endobj
+25 0 obj
+<<
+/D [ 17 0 R /Fit ]
+/S /GoTo
+>>
+endobj
+26 0 obj
+<<
+/A 25 0 R
+/Title (Task 9)
+/Prev 12 0 R
+/Parent 13 0 R
+/Count 0
+/Next 39 0 R
+>>
+endobj
+27 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+28 0 obj
+<<
+/Length 8732
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.501961 .501961 .501961 rg
+BT 1 0 0 1 48.18898 25.51181 Tm (CSA04 Operating Systems \177 Task 9) Tj T* ET
+BT 1 0 0 1 521.7346 25.51181 Tm (Page 1) Tj T* ET
+Q
+q
+1 0 0 1 54.18898 769.5354 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 4 Tm /F2 17 Tf 21 TL 113.0843 0 Td (CSA04 \226 OPERATING SYSTEMS) Tj T* -113.0843 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 747.5354 cm
+q
+.501961 .501961 .501961 rg
+BT 1 0 0 1 0 4 Tm /F1 10 Tf 14 TL 73.30882 0 Td (ASSIGNMENT 1 \177 TASK 9: Evaluate the Memory Hierarchy and I/O Systems) Tj T* -73.30882 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 721.5354 cm
+q
+.933333 .956863 .980392 rg
+n -7 -7 500.8976 26 re f*
+Q
+q
+BT 1 0 0 1 0 3 Tm 12 TL /F2 9 Tf 0 0 0 rg (Scenario:) Tj /F1 9 Tf ( Smart Metro Rail Network) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 704.5354 cm
+q
+BT 1 0 0 1 0 2 Tm 10 TL /F2 8 Tf 0 0 0 rg (Student name:) Tj /F1 8 Tf ( ____________________  ) Tj (  ) Tj /F2 8 Tf (Register number:) Tj /F1 8 Tf ( ____________________) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 696.5354 cm
+Q
+q
+1 0 0 1 54.18898 669.5354 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 3 Tm /F2 14 Tf 17 TL (1. Memory hierarchy) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 637.5354 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 16.8 Tm /F1 9.2 Tf 13 TL (The memory hierarchy balances speed, capacity and cost. Small, fast storage is close to the CPU; larger storage is) Tj T* (slower but less expensive per byte. Approximate access times vary by processor, device and workload.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 506.5354 cm
+q
+.862745 .901961 .945098 rg
+n 0 126 490.3937 -18 re f*
+.090196 .211765 .364706 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 112 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Level) Tj T* ET
+Q
+Q
+q
+1 0 0 1 104.2126 112 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Typical access time \(approx.\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 240.2756 112 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Typical capacity / role) Tj T* ET
+Q
+Q
+0 0 0 rg
+q
+1 0 0 1 5 94 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (CPU registers) Tj T* ET
+Q
+Q
+q
+1 0 0 1 104.2126 94 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Less than 1 ns) Tj T* ET
+Q
+Q
+q
+1 0 0 1 240.2756 94 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Bytes to a few KB; current operands.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 76 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (CPU cache) Tj T* ET
+Q
+Q
+q
+1 0 0 1 104.2126 76 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (About 1\22620 ns) Tj T* ET
+Q
+Q
+q
+1 0 0 1 240.2756 76 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (KB to tens of MB; frequently used data.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 58 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Main memory \(RAM\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 104.2126 58 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (About 50\226100 ns) Tj T* ET
+Q
+Q
+q
+1 0 0 1 240.2756 58 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (GBs; active programs and data.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 40 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (SSD) Tj T* ET
+Q
+Q
+q
+1 0 0 1 104.2126 40 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (About 50\226200 microseconds) Tj T* ET
+Q
+Q
+q
+1 0 0 1 240.2756 40 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Hundreds of GB to TB; persistent fast storage.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 22 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Hard disk) Tj T* ET
+Q
+Q
+q
+1 0 0 1 104.2126 22 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (About 5\22615 ms) Tj T* ET
+Q
+Q
+q
+1 0 0 1 240.2756 22 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (TBs; bulk persistent storage.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Network storage) Tj T* ET
+Q
+Q
+q
+1 0 0 1 104.2126 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Milliseconds or more) Tj T* ET
+Q
+Q
+q
+1 0 0 1 240.2756 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Scalable shared storage; depends on network and service.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.666667 .717647 .768627 RG
+.35 w
+n 0 126 m 490.3937 126 l S
+n 0 0 m 490.3937 0 l S
+n 0 0 m 0 126 l S
+n 490.3937 0 m 490.3937 126 l S
+n 0 108 m 490.3937 108 l S
+n 0 90 m 490.3937 90 l S
+n 0 72 m 490.3937 72 l S
+n 0 54 m 490.3937 54 l S
+n 0 36 m 490.3937 36 l S
+n 0 18 m 490.3937 18 l S
+n 99.2126 0 m 99.2126 126 l S
+n 235.2756 0 m 235.2756 126 l S
+Q
+Q
+Q
+q
+1 0 0 1 54.18898 479.5354 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 3 Tm /F2 14 Tf 17 TL (2. Recommended data placement) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 343.5354 cm
+q
+.862745 .901961 .945098 rg
+n 0 130 490.3937 -18 re f*
+.090196 .211765 .364706 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 116 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Data) Tj T* ET
+Q
+Q
+q
+1 0 0 1 104.2126 116 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Recommended location) Tj T* ET
+Q
+Q
+q
+1 0 0 1 308.3071 116 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Reason) Tj T* ET
+Q
+Q
+0 0 0 rg
+q
+1 0 0 1 5 98 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Timetable data) Tj T* ET
+Q
+Q
+q
+1 0 0 1 104.2126 88 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 12 Tm /F1 8 Tf 10 TL (RAM/cache on control servers, persistent database on) Tj T* (SSD) Tj T* ET
+Q
+Q
+q
+1 0 0 1 308.3071 88 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 12 Tm /F1 8 Tf 10 TL (Fast look-ups with durable storage and) Tj T* (replication.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 70 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (CCTV recordings) Tj T* ET
+Q
+Q
+q
+1 0 0 1 104.2126 60 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 12 Tm /F1 8 Tf 10 TL (High-capacity disk/object storage; temporary buffers in) Tj T* (RAM) Tj T* ET
+Q
+Q
+q
+1 0 0 1 308.3071 60 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 12 Tm /F1 8 Tf 10 TL (Large sequential video data needs capacity and) Tj T* (sustained write throughput.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 42 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Smart-card transactions) Tj T* ET
+Q
+Q
+q
+1 0 0 1 104.2126 32 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 12 Tm /F1 8 Tf 10 TL (Durable database on replicated SSD storage, with) Tj T* (controlled caches) Tj T* ET
+Q
+Q
+q
+1 0 0 1 308.3071 32 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 12 Tm /F1 8 Tf 10 TL (Transactions require integrity, durability, access) Tj T* (control and audit.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 14 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Brake-sensor readings) Tj T* ET
+Q
+Q
+q
+1 0 0 1 104.2126 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 12 Tm /F1 8 Tf 10 TL (Immediate processing in memory; safety event log in) Tj T* (protected persistent storage) Tj T* ET
+Q
+Q
+q
+1 0 0 1 308.3071 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 12 Tm /F1 8 Tf 10 TL (The control loop must not wait for slow disk or) Tj T* (network storage.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.666667 .717647 .768627 RG
+.35 w
+n 0 130 m 490.3937 130 l S
+n 0 0 m 490.3937 0 l S
+n 0 0 m 0 130 l S
+n 490.3937 0 m 490.3937 130 l S
+n 0 112 m 490.3937 112 l S
+n 0 84 m 490.3937 84 l S
+n 0 56 m 490.3937 56 l S
+n 0 28 m 490.3937 28 l S
+n 99.2126 0 m 99.2126 130 l S
+n 303.3071 0 m 303.3071 130 l S
+Q
+Q
+Q
+q
+1 0 0 1 54.18898 316.5354 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 3 Tm /F2 14 Tf 17 TL (3. Programmed I/O, interrupt-driven I/O and DMA) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 297.5354 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.8 Tm /F1 9.2 Tf 13 TL (\177 Programmed I/O: CPU repeatedly checks device status and transfers data. It is simple but can waste CPU time.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 265.5354 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 16.8 Tm /F1 9.2 Tf 13 TL (\177 Interrupt-driven I/O: device interrupts the CPU when it needs attention or a transfer event occurs. It avoids continuous) Tj T* (polling but frequent interrupts can create overhead.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 233.5354 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 16.8 Tm /F1 9.2 Tf 13 TL (\177 Direct Memory Access \(DMA\): a DMA controller transfers blocks between a device and memory with limited CPU) Tj T* (involvement. It is efficient for large, high-throughput streams such as CCTV video.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 201.5354 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 16.8 Tm /F1 9.2 Tf 13 TL (The CCTV recorder should use DMA-capable capture/storage hardware and sufficiently large buffers. The CPU can) Tj T* (process metadata and coordinate transfers rather than copying every byte itself.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 174.5354 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 3 Tm /F2 14 Tf 17 TL (4. Completed average-access-time program) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 142.5354 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 16.8 Tm /F1 9.2 Tf 13 TL (The effective average access time is the cache-hit time plus the probability-weighted cost of reaching main memory or) Tj T* (SSD.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 56.53543 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 5 73.9 Tm /F3 7.1 Tf 9 TL (#include <stdio.h>) Tj T*  T* (double avg_access\(double h1, double t1, double h2,) Tj T* (                  double t2, double t3\)) Tj T* ({) Tj T* (    return h1 * t1 + \(1 - h1\) * \(h2 * t2 + \(1 - h2\) * t3\);) Tj T* (}) Tj T*  T* (int main\(void\)) Tj T* ET
+Q
+ 
+
+Q
+
+endstream
+endobj
+29 0 obj
+<<
+/Length 230
+>>
+stream
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 115.973 706.5594 Tm
+(S Monica) Tj
+T*
+ET
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 282.285 706.5594 Tm
+(1972260026) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+30 0 obj
+<<
+/Contents 31 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 32 0 R
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+31 0 obj
+[ 41 0 R 42 0 R ]
+endobj
+32 0 obj
+<<
+/F1 33 0 R
+/F1-0 40 0 R
+/F2 34 0 R
+/F3 35 0 R
+>>
+endobj
+33 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+34 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+35 0 obj
+<<
+/BaseFont /Courier
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+36 0 obj
+<<
+/Contents 37 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 32 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+37 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 2056
+>>
+stream
+Gatm<D0+E#&H9tYfL[G2S:I^8QR:rjl6Mq/NcAM`rPFNV&-jTqP'hJj@645Qh)u&fCh%9$Cd?G)m^)ZCmbTQ3R.t=YcZfK[`t47q=CBf9S:]i@/dtP7rNL@nWCK8nL^_%IDKr#nq%hc`(,HT-C@,nP=CE&#@!dW@=eQ#:"a!NmhO6&*$8.]<Z5HoKUuDag,:a%-aQ,:abTdsRL#EDkC?b>+b6T*>hq!"sAfU0'`$[CR&TMS"I+'i5a)c72S`f0f:NNdK9(C"`'<G^/l.ad9J-\V4(rm^<#Rj@I5R_aa8[:<--QHHnAAO9$mq[/oGEY_:JgK*K]?HJ\k\*-3rNEa5Hq>X,=93,t"cn6-@/ObT7\&W2\'#Xj1hY<$3?=XfF89fp2AcqLr]9;[YAA=QC($K+E+q#S7O7I-bZFT4)EB\>lK-4:&T!q&Y9KB>.O]6s$@a";>ABWfaV;,uW6-A#JGU^71$UqIM.\4:r-P/-?&L=bm#lhh7Z1VSF3U78f.9d4'T2P@m*"X-:Q+&GY,C(ds5Ok^H[-Xh1i/>Aj-0XA=X!SDGoChGL0@nUgp]JOq@\d7H##QIY?EJma^paq0j$Ql"t]sqiY7_NS#:JmQkg,#.SdPP%A"O<'Mpj:-?:rcT(U\.h6amn`0M6_(bS?eV574ufTq:/g0_oJr48k%E)hc(*NOJ^@pekRU%e?GgC\e=(o\J,d/TH/.=UjV8ha)/3%XZa82>-HDa2%F)98lV^".L<A*m::0I'2-@+^b[p`:94mfoY=_d4"Hb$#bUVp;#f[am7m1RD[Q,[*SgUiM:_7?MW0\*UWR'%c^/Q@usm\7e0-BALZ%9Upg&A0g@5i'sU&6r!`1$_ML-^=Zr1:A^nHfPZk$CD1Nr_S0fH9X(QTfB38#_'QkrNp_UPQ)U;^Zu"XH$TpiW8'YWo2usS[!Wt\]G!\3dD>6kF(_ePJ7Q1JsG]jaqdBc9/krp"SE&OD[$fc7g`Q/Hr]M_uuJA%k2`>CcO=>jlfT!I;WGWYuu@kLahY`pG?Y@*KfMrpCjk%L!a3ufC8T1l9R5*XTqJ/q8I!LOu(2.^b:W9,X`YYPY.f6\U/Ie[G3>n]$:"8R<OgnB*:J4Y,H?:m)>RWFR,JOq[iq0dX:k+fbsp<_n1/htWB@R#\S?m(;?%q?'XM[5Otq*=N+Ha0Xm&WWR_NJianI=Z`68TPp*Q$Y9J$(ZE;eM&S]==&4spb1q[TTmq=0Y40A\<$:bdQ*m48]J[U)X)s=IfS!7j<&Cb@Wo_,8mqTdNa9cKq%o$6++92Gi`>NN13>a-O%1,NMPZcNFi!o>a*fem\]A85-,d<#g*-*#`H+3l;sfF*ah7r/ht[3)0mn9N?j'S?\b,8fW<T!plkk`ff1gP!fG&"@S&0k#1>;oneml$DYr-*J,&E.GL@DVh1:O+(%8LTG8+:CZJ7iJ0!:SJ@gIl6"Y`6DP\$0r*^-FS52]Ks-.&_<N`g`IjpnqEZYnKSkX\ea$Gag0V@-@hgm#.1u/dD1\FN:Xi(>S;%Y&/i-hi!HY-PiWNF$*k:#80TgDa=h,SO3dI09Z\hd:FL9<_FRu9MeJ)J*$<t_42sil1m45/f0BkQq"-K<:W^\=Zkh@T.p?deYu(T/D_Z1lU9"h'(oWr7-#g&pF5Q?]ur1!O>6ppnH+VUM?\qK&^M,E-=@"[K;Gl_V^&Rjr7)r?bBOLjhJBZ*5DUkX:0[Rn,pEa7cB/K>BSg0NZ=4K#E0`$4Gdl*LplX)V:_4)*B?=/1qq#G4a:eEN9Z1Q5fFoq.>bCQZ'&XZa>An#Yc3X8#.dA:12*m0Kfo2N^1KCgeK$1e@3!!SjJelm-eL?63_OcsmnKlZ_C#0gHE0A[g<"^)$%ukF;)`i$'L&Ij'H&TI)du!Fkcg1o/n!U$b7Y-UD=LX]jFr(Qnj8GH2Ze`ToVk>-/R!?fKaG$XN:/db/.c9/XUkq9-=h9cQUo'Tl5/<hY>[q16?uU*jmj%Z5Xh(G/+1G@f1hAJu*irD3Q4sknJub\f&:N!F3m99!$4I54I:^s;UNX;irC3DQ`j[Hakkkqrqecl~>
+endstream
+endobj
+38 0 obj
+<<
+/D [ 30 0 R /Fit ]
+/S /GoTo
+>>
+endobj
+39 0 obj
+<<
+/A 38 0 R
+/Title (Task 10)
+/Prev 26 0 R
+/Parent 13 0 R
+/Count 0
+/Next 51 0 R
+>>
+endobj
+40 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+41 0 obj
+<<
+/Length 5042
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.501961 .501961 .501961 rg
+BT 1 0 0 1 48.18898 25.51181 Tm (CSA04 Operating Systems \177 Task 10) Tj T* ET
+BT 1 0 0 1 521.7346 25.51181 Tm (Page 1) Tj T* ET
+Q
+q
+1 0 0 1 54.18898 769.5354 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 4 Tm /F2 17 Tf 21 TL 113.0843 0 Td (CSA04 \226 OPERATING SYSTEMS) Tj T* -113.0843 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 747.5354 cm
+q
+.501961 .501961 .501961 rg
+BT 1 0 0 1 0 4 Tm /F1 10 Tf 14 TL 127.7688 0 Td (ASSIGNMENT 1 \177 TASK 10: Measure and Compare) Tj T* -127.7688 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 721.5354 cm
+q
+.933333 .956863 .980392 rg
+n -7 -7 500.8976 26 re f*
+Q
+q
+BT 1 0 0 1 0 3 Tm 12 TL /F2 9 Tf 0 0 0 rg (Scenario:) Tj /F1 9 Tf ( Smart Metro Rail Network) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 704.5354 cm
+q
+BT 1 0 0 1 0 2 Tm 10 TL /F2 8 Tf 0 0 0 rg (Student name:) Tj /F1 8 Tf ( ____________________  ) Tj (  ) Tj /F2 8 Tf (Register number:) Tj /F1 8 Tf ( ____________________) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 696.5354 cm
+Q
+q
+1 0 0 1 54.18898 669.5354 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 3 Tm /F2 14 Tf 17 TL (1. Purpose) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 624.5354 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 29.8 Tm /F1 9.2 Tf 13 TL (This task compares theoretical expectations with measurements from a Linux system. Results depend on CPU model,) Tj T* (kernel, compiler, storage, background load and virtualization, so the report should include the actual machine details) Tj T* (and measured values rather than invented timings.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 597.5354 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 3 Tm /F2 14 Tf 17 TL (2. Measuring system calls) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 552.5354 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 29.8 Tm /F1 9.2 Tf 13 TL (Compile the Task 5 program and run it with strace -c. Repeat with buffer sizes of 8, 64 and 4096 bytes, and with) Tj T* (different input-file sizes. For a file of n bytes and buffer size b, direct reads are approximately ceil\(n/b\) data calls plus) Tj T* (one final EOF call. Larger buffers normally reduce the number of read\(\) calls.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 538.5354 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 5 1.9 Tm /F3 7.1 Tf 9 TL (strace -c ./task5\\nstrace -e trace=read,write,openat ./task5) Tj T* ET
+Q
+q
+1 0 0 1 54.18898 511.5354 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 3 Tm /F2 14 Tf 17 TL (3. User time versus kernel time) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 466.5354 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 29.8 Tm /F1 9.2 Tf 13 TL (Create two loops that each perform one million operations: one calls getpid\(\) repeatedly and the other calls an ordinary) Tj T* -0.044778 Tw (function. The getpid\(\) loop may enter the kernel on systems where the call is implemented as a system call; the ordinary) Tj T* 0 Tw (function normally remains in user space. Use the time command to compare user and system CPU time.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 236.5354 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 5 217.9 Tm /F3 7.1 Tf 9 TL (#include <stdio.h>) Tj T* (#include <unistd.h>) Tj T*  T* (static volatile long sink;) Tj T*  T* (static long ordinary_function\(long x\)) Tj T* ({) Tj T* (    return x + 1;) Tj T* (}) Tj T*  T* (int main\(void\)) Tj T* ({) Tj T* (    long sum = 0;) Tj T* (    for \(long i = 0; i < 1000000; i++\)) Tj T* (        sum += \(long\)getpid\(\);) Tj T* (    sink = sum;) Tj T* (    printf\("getpid loop complete: %ld\\n", sink\);) Tj T*  T* (    sum = 0;) Tj T* (    for \(long i = 0; i < 1000000; i++\)) Tj T* (        sum += ordinary_function\(i\);) Tj T* (    sink = sum;) Tj T* (    printf\("ordinary loop complete: %ld\\n", sink\);) Tj T* (    return 0;) Tj T* (}) Tj T* ET
+Q
+q
+1 0 0 1 54.18898 220.5354 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 5 1.9 Tm /F3 7.1 Tf 9 TL (gcc -O2 -Wall -Wextra task10_loops.c -o task10_loops\\ntime ./task10_loops) Tj T* ET
+Q
+q
+1 0 0 1 54.18898 174.5354 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 29.8 Tm /F1 9.2 Tf 13 TL (Run the loops separately as well for a cleaner comparison. Repeat each test several times and report the median.) Tj T* (Compiler optimization, CPU frequency scaling and system load can affect the result. On some Linux architectures or) Tj T* (versions, selected calls may use a user-space fast path, so verify rather than assume.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 147.5354 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 3 Tm /F2 14 Tf 17 TL (4. Measuring process creation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 102.5354 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 29.8 Tm /F1 9.2 Tf 13 TL (Measure the time to create and wait for 1,000 child processes using fork\(\) and waitpid\(\). Use) Tj T* (clock_gettime\(CLOCK_MONOTONIC\) around the loop. Ensure every child exits promptly and every parent wait is) Tj T* (successful. Report total time and average time per child.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 52.53543 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 5 37.9 Tm /F3 7.1 Tf 9 TL (#define _POSIX_C_SOURCE 200809L) Tj T* (#include <stdio.h>) Tj T* (#include <stdlib.h>) Tj T* (#include <unistd.h>) Tj T* (#include <sys/wait.h>) Tj T* ET
+Q
+ 
+
+Q
+
+endstream
+endobj
+42 0 obj
+<<
+/Length 230
+>>
+stream
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 115.973 706.5594 Tm
+(S Monica) Tj
+T*
+ET
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 282.285 706.5594 Tm
+(1972260026) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+43 0 obj
+<<
+/Contents 44 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 45 0 R
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+44 0 obj
+[ 53 0 R 54 0 R ]
+endobj
+45 0 obj
+<<
+/F1 46 0 R
+/F1-0 52 0 R
+/F2 47 0 R
+>>
+endobj
+46 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+47 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+48 0 obj
+<<
+/Contents 49 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 45 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+49 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 1061
+>>
+stream
+Gatm895iiK&AI=/bV<Bk>Z%e5]qrO\.+$RTKqA!);e(_kMKDE>Jc"ap,:VKF]0R3GD*tc-R$mCt,9`to>b66Cpn<JP5>%"@oEUI>Z%N$gGh6=$Fg^VD][;R^>8L9l]3<(d^Vc0ea=[7k's_\g(5b^`;RR57$*N_\gu^]nm=[bOj,WWf*"u'Z50BaR?H#\_j`f)O$2kf<od!jD8C<[6qK]a2eIeL"EoT<JICZZ<8naY_<+WH^\?qe[gWuqFTbK(KAA"I8W@/YR[J&)1>rMKZiLl.#",^^t^Rh_^?;4RE0BN,N,]cok+cRg80Z6U&K:e2L6p.Ha>L=E2%\UKsR,cD<H5CKB-DG%$i2uZn\q*_4iB[XkN6BY*RJ$O^#p[oK"'R]"cAuqI#<Z.=T$Sd@`$+hHIf_E'a9]ot?lU1QHFO)T*AF&C?<K'8f`h;2pD@:t!X]o2Co=RhQAVQNd%ZC#bS)25,^pTD-$h.P!gUP_rCnR#eJ"*7hQ[YY'N-i3"er)B9jW=KoZDGF?=,+!(<UCnn*UVce!TO%_LZ)7pttCKe91a4[-gEcDOe"s:n(!<66,r?#M>6]oBG<<'=U30rDA]o6"qSkj(qkrA\!Oon/>eA[!c3H5\XQKP*qEM[X,B_;(g)!Wb^YV5c;+@-W5b*^=Y]d:JTZ4]YCQYnDHZ-R:[25L(a_XR)osAXB,KDI!E$<@<Qt'V=UdgrG4>[:>t>@EsfFjVqt<u@gu_n<Z.>50CZb_R!El/Jore[5g:hB($RLWh]Q<0rbju8"Pe:"N0ScRFk+U3WOn=#+M+RjC]85CZ7@oBK<4$-Q04n/R[S[:BK3Y-ikAg3k$klt_IBM6(.Lt7r"0tG3Pp5?4@Q!<;='H/_aHkCB8?n@1^S:K.Y6^n2(Y6C4.6@qAb8IPpCL,2>FGSB0AWbsju)VkUuc4NCLgT.DD'r?:dUa[3:1]&E-OHiOraW/ZG_:f'U_Y4/5i>1PiH^cn:%)D(q'M[Fb&/(:U[mIli/(d.!n]YYJ,gkWVXpCN^*e9LmOLX1cqJ!L7h!BT";r\LL4-fY5SIIaVES~>
+endstream
+endobj
+50 0 obj
+<<
+/D [ 43 0 R /Fit ]
+/S /GoTo
+>>
+endobj
+51 0 obj
+<<
+/A 50 0 R
+/Title (Task 11)
+/Prev 39 0 R
+/Parent 13 0 R
+/Count 0
+/Next 64 0 R
+>>
+endobj
+52 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+53 0 obj
+<<
+/Length 8063
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.501961 .501961 .501961 rg
+BT 1 0 0 1 48.18898 25.51181 Tm (CSA04 Operating Systems \177 Task 11) Tj T* ET
+BT 1 0 0 1 521.7346 25.51181 Tm (Page 1) Tj T* ET
+Q
+q
+1 0 0 1 54.18898 769.5354 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 4 Tm /F2 17 Tf 21 TL 113.0843 0 Td (CSA04 \226 OPERATING SYSTEMS) Tj T* -113.0843 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 747.5354 cm
+q
+.501961 .501961 .501961 rg
+BT 1 0 0 1 0 4 Tm /F1 10 Tf 14 TL 61.90382 0 Td (ASSIGNMENT 1 \177 TASK 11: Recommend and Defend the Operating-System Plan) Tj T* -61.90382 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 721.5354 cm
+q
+.933333 .956863 .980392 rg
+n -7 -7 500.8976 26 re f*
+Q
+q
+BT 1 0 0 1 0 3 Tm 12 TL /F2 9 Tf 0 0 0 rg (Scenario:) Tj /F1 9 Tf ( Smart Metro Rail Network) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 704.5354 cm
+q
+BT 1 0 0 1 0 2 Tm 10 TL /F2 8 Tf 0 0 0 rg (Student name:) Tj /F1 8 Tf ( ____________________  ) Tj (  ) Tj /F2 8 Tf (Register number:) Tj /F1 8 Tf ( ____________________) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 696.5354 cm
+Q
+q
+1 0 0 1 54.18898 669.5354 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 3 Tm /F2 14 Tf 17 TL (1. Recommended complete plan) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 449.5354 cm
+q
+.862745 .901961 .945098 rg
+n 0 214 490.3937 -18 re f*
+.090196 .211765 .364706 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 200 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Environment) Tj T* ET
+Q
+Q
+q
+1 0 0 1 92.87402 200 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (OS type and structure) Tj T* ET
+Q
+Q
+q
+1 0 0 1 257.2835 200 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Services, protection and I/O) Tj T* ET
+Q
+Q
+0 0 0 rg
+q
+1 0 0 1 5 182 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Train control) Tj T* ET
+Q
+Q
+q
+1 0 0 1 92.87402 172 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 12 Tm /F1 8 Tf 10 TL (Certified hard RTOS; microkernel or) Tj T* (partitioned safety architecture) Tj T* ET
+Q
+Q
+q
+1 0 0 1 257.2835 172 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 12 Tm /F1 8 Tf 10 TL (Fixed-priority scheduling, bounded interrupts, memory) Tj T* (protection, watchdog, minimal drivers and direct sensor I/O.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 154 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Platform displays) Tj T* ET
+Q
+Q
+q
+1 0 0 1 92.87402 154 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Embedded OS; modular design) Tj T* ET
+Q
+Q
+q
+1 0 0 1 257.2835 144 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 12 Tm /F1 8 Tf 10 TL (Graphics, network updates, watchdog, signed software and) Tj T* (restricted user access.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 126 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Ticket kiosks) Tj T* ET
+Q
+Q
+q
+1 0 0 1 92.87402 126 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Hardened embedded OS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 257.2835 116 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 12 Tm /F1 8 Tf 10 TL (Secure boot, payment isolation, least privilege, encrypted) Tj T* (communication, audit logs and controlled updates.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 98 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Staff handhelds) Tj T* ET
+Q
+Q
+q
+1 0 0 1 92.87402 98 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Mobile OS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 257.2835 88 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 12 Tm /F1 8 Tf 10 TL (Power management, device encryption, authentication, wireless) Tj T* (security and offline synchronization.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 70 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Control room) Tj T* ET
+Q
+Q
+q
+1 0 0 1 92.87402 70 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Clustered server OS; modular/hybrid kernel) Tj T* ET
+Q
+Q
+q
+1 0 0 1 257.2835 60 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 12 Tm /F1 8 Tf 10 TL (Database, replication, fail-over, backups, monitoring, access) Tj T* (control, audit and redundant network/storage.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 42 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (CCTV analytics) Tj T* ET
+Q
+Q
+q
+1 0 0 1 92.87402 42 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Multiprocessor OS using SMP) Tj T* ET
+Q
+Q
+q
+1 0 0 1 257.2835 32 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 12 Tm /F1 8 Tf 10 TL (Parallel processing, DMA, high-throughput storage, process) Tj T* (isolation and resource limits.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 14 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Inter-line services) Tj T* ET
+Q
+Q
+q
+1 0 0 1 92.87402 14 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Distributed architecture) Tj T* ET
+Q
+Q
+q
+1 0 0 1 257.2835 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 12 Tm /F1 8 Tf 10 TL (Mutual authentication, encryption, API authorization, replication,) Tj T* (logging and network segmentation.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.666667 .717647 .768627 RG
+.35 w
+n 0 214 m 490.3937 214 l S
+n 0 0 m 490.3937 0 l S
+n 0 0 m 0 214 l S
+n 490.3937 0 m 490.3937 214 l S
+n 0 196 m 490.3937 196 l S
+n 0 168 m 490.3937 168 l S
+n 0 140 m 490.3937 140 l S
+n 0 112 m 490.3937 112 l S
+n 0 84 m 490.3937 84 l S
+n 0 56 m 490.3937 56 l S
+n 0 28 m 490.3937 28 l S
+n 87.87402 0 m 87.87402 214 l S
+n 252.2835 0 m 252.2835 214 l S
+Q
+Q
+Q
+q
+1 0 0 1 54.18898 422.5354 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 3 Tm /F2 14 Tf 17 TL (2. Protection and I/O strategy) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 364.5354 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 42.8 Tm /F1 9.2 Tf 13 TL (Separate safety-critical train-control functions from passenger-facing and analytics workloads. Use hardware memory) Tj T* (protection and least-privilege accounts. Apply secure boot and signed updates to embedded devices. Use DMA for) Tj T* (high-volume video and interrupt-driven input for event-based sensors. Use durable replicated storage for transactions) Tj T* (and logs. Network communications must be authenticated and encrypted.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 337.5354 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 3 Tm /F2 14 Tf 17 TL (3. Limitations and risks) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 318.5354 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.8 Tm /F1 9.2 Tf 13 TL (\177 A microkernel or certified RTOS may have higher licensing, training or integration costs.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 299.5354 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.8 Tm /F1 9.2 Tf 13 TL (\177 Clusters improve availability but introduce replication, split-brain and fail-over configuration risks.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 267.5354 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 16.8 Tm /F1 9.2 Tf 13 TL (\177 A distributed network can be affected by link failure, delay or inconsistent data; train safety must not depend on cloud) Tj T* (connectivity.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 235.5354 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 16.8 Tm /F1 9.2 Tf 13 TL (\177 Different OS families increase support complexity and require consistent patch, monitoring and configuration) Tj T* (management.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 216.5354 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.8 Tm /F1 9.2 Tf 13 TL (\177 A faulty update can affect many devices unless updates are staged, signed, tested and reversible.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 189.5354 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 3 Tm /F2 14 Tf 17 TL (4. Scaling to five lines) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 131.5354 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 42.8 Tm /F1 9.2 Tf 13 TL (The design can scale by adding station-level edge systems, control-room cluster capacity, storage nodes and network) Tj T* (links. Services should use documented interfaces and authenticated APIs. Passenger records should be partitioned or) Tj T* (replicated according to consistency and privacy requirements. Capacity planning must include the increase from 40 to) Tj T* (130 trains and from 600 to 2,400 cameras.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 104.5354 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 3 Tm /F2 14 Tf 17 TL (5. Alternative: one RTOS family for every embedded device) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 59.53543 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 29.8 Tm /F1 9.2 Tf 13 TL -0.025357 Tw (Using one RTOS family can simplify staff training, tooling, security updates and long-term maintenance. Different device) Tj T* 0 Tw -0.052139 Tw (configurations can enable only the required drivers and services. However, the smallest display or kiosk may need more) Tj T* 0 Tw (memory than a purpose-built tiny OS. A faulty common update could affect all 130 trains and other devices, creating a) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+endstream
+endobj
+54 0 obj
+<<
+/Length 230
+>>
+stream
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 115.973 706.5594 Tm
+(S Monica) Tj
+T*
+ET
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 282.285 706.5594 Tm
+(1972260026) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+55 0 obj
+<<
+/Contents 56 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 57 0 R
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+56 0 obj
+[ 66 0 R 67 0 R ]
+endobj
+57 0 obj
+<<
+/F1 58 0 R
+/F1-0 65 0 R
+/F2 59 0 R
+/F3 60 0 R
+>>
+endobj
+58 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+59 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+60 0 obj
+<<
+/BaseFont /Symbol
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+61 0 obj
+<<
+/Contents 62 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 57 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+62 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 1879
+>>
+stream
+Gatm;@;jmY&H1HmE?DO(;Cp"Wm=*74"XpUK=lTr.cn@4u[b43I-;sBH?b]*'ZK3uM*40Qk-`'5FGPCO]0qg?$-K.mh6pIm=qDP$X6E:PAds+Kc?g3p-X1r"a.gs+rN3hsPj4QCpAdNn]?#TZL8[nS=&LWLUE^>ml4A1i+6E?9PhVR.KVt?\B=u`@fFFUNT91tn?q4(L&4oiSu[/*IsfD__bI^;TYcdQTO^>GL61(E.9*O(U.9KNOOF:ljIfbAP54:]QtBZDs#`!a>V-bPDm=JVPYeS<-(RTs\DkEN;Q>>8,BQKq&LjKNB)D=j-r,;-K:m4=Z"=>@5;.P2"-$DD1K;[&B+F1c?QIEd,=Q$okkh2p^O[>0-7ICS`+7H8VTRANo5gXDG73>G"m6Rt(]%esV9,iG%[Q*Z72/*Xtja5Dp!BZn>Tm#T/A/5260'@e:.L-,Pa_*QREN>@RA(&laNmKB1BA[D\FW)>Y1iu&(A8is17>dK_iCNb'Ep)PE>;&^Nu^KRs`H^kYrgS.!B!AU+g[3aR,Q)PdH8#nte_l*rA$hfD(CiEViiee+P*Jb*Ap4+598PoeNfAeYA4=Q&%1&ap.3!><f5\af<X]^/kYsu$eCEGEJX;ggmQ,3ciGd@G*&_Wh'4Ao2`s.d/mH+i/'SF@*@1^^$5%>)O(WU\>tI#5Kqj%kL<BTQ\Q=:=4H6JRH3bu-B#bA2f6(Jl*>[dJZ6BaN"le#t6L(51![FIP(rPY.tfiAL)BUGC(Cp)^9_3EM.MmJ=3MO<[\rCS/:=HL/p671N0e"roD03/"&JiC%)0nV5JjC?irDL(KU(*KR><6c_XEQ!PD>NQNbf#bNYM5hQ.@"3%hPk=a;Y9*]3fa%Pl5'Mjm&T$8ZYZfuk-IAN"3'upH3)72+/g;mb"UB2a'&[gCCa3lid9!6+@(?G^-P%4i1RJK,^05&r^oA>IG\t""!R\I@m2]Ih<`H%R/#B6Tcl`fj,R\%`aM@Q"$!V<pe4s4X;hp=N%CJ^Q&me(FCp@tQ-/F+(spS%Ib#N!,W]$Cgc]p66P],QDu301siG?p+3TCTF4]Nn^\ed/Z:UU&:<nkO3cT$./TSac>HU4MBu%N.$DX9Q1KOJ/"F&7pp92Q$+YBIt\Qoe!3/`Bj%5bB.h"T!gV$0+KYk+]Qm_q"flZ7SO2-VUZ8cDjDfdQ9jRLTJD,f66@NEgQoJ_"Y@S8!59EXTod:D3I4_^?+8htAMdUbIomT5A,:9)-D>]kJ0:=EC[:5o>WiK<GN`b</nkjH\OaRZO'OS_WoVaWXD0&<ki][b77p&UBiGpJO^mjuhT:)_[ZCEGL[h54_V=bfACC*Q1.h2SCfZ!-$(X8sTaqtTX<#.5$\9@'1P1Luj%rI8CC.hI%BSL72diC>au=o('I2E/gp(S#oXV5tWf@-$FG<G%Ng&q.$*!*IF=3i?PVkl[*7&@ER_g4<T/co>1?;-TY9iq]^k.\8CZAgZ[VdSH:3tl]Y>+-\WmerJ467=mg)'>b'3!u@2%&KR(1@Wu&18Bh7#';[4uAN@0MM*QN\FL&?!WY.S=cH]+O"Qn]J)">ZI3.=j2d^)5N7@W!6;%-re-NM0@g!!GRs=rRa>r6@(BeCd&L/(\T0+8mJ/#J!M_LK@Eu9:kuP2EWdU`K*U2;YdPGIIV!2NUB:F@]I'W"C<$'g6qX)24pU>XC?WPlR:.ub_TsV_+2`mNUMUi'NU_*3IEap#YLN&<1b;JIMk-!J2''IVCcCln^NKE^U)j%sLFm<BoGs8_O%E@&':Aa9oF=R53*S\$Xp5X2P*-e$E0Qbo)%&0kq3:Bjkm'4GOcHk3`rpHe?26u_hE7O5+Kro2U0N[*e#As:l1kr=m`pN3<_%#U$c-iZm!'drq-N~>
+endstream
+endobj
+63 0 obj
+<<
+/D [ 55 0 R /Fit ]
+/S /GoTo
+>>
+endobj
+64 0 obj
+<<
+/A 63 0 R
+/Title (Task 12)
+/Prev 51 0 R
+/Parent 13 0 R
+/Count 0
+>>
+endobj
+65 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+66 0 obj
+<<
+/Length 8404
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.501961 .501961 .501961 rg
+BT 1 0 0 1 48.18898 25.51181 Tm (CSA04 Operating Systems \177 Task 12) Tj T* ET
+BT 1 0 0 1 521.7346 25.51181 Tm (Page 1) Tj T* ET
+Q
+q
+1 0 0 1 54.18898 769.5354 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 4 Tm /F2 17 Tf 21 TL 113.0843 0 Td (CSA04 \226 OPERATING SYSTEMS) Tj T* -113.0843 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 747.5354 cm
+q
+.501961 .501961 .501961 rg
+BT 1 0 0 1 0 4 Tm /F1 10 Tf 14 TL 42.72382 0 Td (ASSIGNMENT 1 \177 TASK 12: Re-evaluate and Adapt the Design \226 Day-4 Design Challenge) Tj T* -42.72382 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 721.5354 cm
+q
+.933333 .956863 .980392 rg
+n -7 -7 500.8976 26 re f*
+Q
+q
+BT 1 0 0 1 0 3 Tm 12 TL /F2 9 Tf 0 0 0 rg (Scenario:) Tj /F1 9 Tf ( Smart Metro Rail Network) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 704.5354 cm
+q
+BT 1 0 0 1 0 2 Tm 10 TL /F2 8 Tf 0 0 0 rg (Student name:) Tj /F1 8 Tf ( ____________________  ) Tj (  ) Tj /F2 8 Tf (Register number:) Tj /F1 8 Tf ( ____________________) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 696.5354 cm
+Q
+q
+1 0 0 1 54.18898 669.5354 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 3 Tm /F2 14 Tf 17 TL (1. Introduction and decision) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 611.5354 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 42.8 Tm /F1 9.2 Tf 13 TL (The new requirements introduce driverless operation and a mobile ticketing app backed by a public cloud analytics) Tj T* (service shared with partner metro lines. The original architecture should be MODIFIED rather than completely) Tj T* (discarded. Its separation of real-time, embedded, mobile, clustered and distributed systems remains appropriate, but) Tj T* (stronger safety assurance and cloud security are required.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 584.5354 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 3 Tm /F2 14 Tf 17 TL (2. A. Impact analysis) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 438.5354 cm
+q
+.862745 .901961 .945098 rg
+n 0 140 490.3937 -18 re f*
+.090196 .211765 .364706 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 126 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Changed requirement) Tj T* ET
+Q
+Q
+q
+1 0 0 1 112.7165 126 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Affected OS elements) Tj T* ET
+Q
+Q
+q
+1 0 0 1 282.7953 126 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Impact) Tj T* ET
+Q
+Q
+0 0 0 rg
+q
+1 0 0 1 5 108 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Driverless trains) Tj T* ET
+Q
+Q
+q
+1 0 0 1 112.7165 98 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 12 Tm /F1 8 Tf 10 TL (RTOS type, scheduling, drivers, interrupts,) Tj T* (protection and communications) Tj T* ET
+Q
+Q
+q
+1 0 0 1 282.7953 88 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 22 Tm /F1 8 Tf 10 TL (Train control becomes fully autonomous and requires) Tj T* (stronger fault containment, redundancy and verified) Tj T* (deadlines.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 70 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Radio link to control room) Tj T* ET
+Q
+Q
+q
+1 0 0 1 112.7165 60 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 12 Tm /F1 8 Tf 10 TL (Communication services, network security) Tj T* (and fault handling) Tj T* ET
+Q
+Q
+q
+1 0 0 1 282.7953 60 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 12 Tm /F1 8 Tf 10 TL (The train must remain safe during delay, loss or) Tj T* (compromise of the radio link.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 42 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Mobile ticketing app) Tj T* ET
+Q
+Q
+q
+1 0 0 1 112.7165 32 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 12 Tm /F1 8 Tf 10 TL (Mobile OS, app sandbox, authentication and) Tj T* (secure storage) Tj T* ET
+Q
+Q
+q
+1 0 0 1 282.7953 32 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 12 Tm /F1 8 Tf 10 TL (Passenger identity and payment-related data must be) Tj T* (protected on personal devices.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 14 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Public cloud analytics) Tj T* ET
+Q
+Q
+q
+1 0 0 1 112.7165 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 12 Tm /F1 8 Tf 10 TL (Distributed OS/services, virtualization,) Tj T* (storage and access control) Tj T* ET
+Q
+Q
+q
+1 0 0 1 282.7953 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 12 Tm /F1 8 Tf 10 TL (Shared data requires tenant isolation, encryption,) Tj T* (monitoring and privacy controls.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.666667 .717647 .768627 RG
+.35 w
+n 0 140 m 490.3937 140 l S
+n 0 0 m 490.3937 0 l S
+n 0 0 m 0 140 l S
+n 490.3937 0 m 490.3937 140 l S
+n 0 122 m 490.3937 122 l S
+n 0 84 m 490.3937 84 l S
+n 0 56 m 490.3937 56 l S
+n 0 28 m 490.3937 28 l S
+n 107.7165 0 m 107.7165 140 l S
+n 277.7953 0 m 277.7953 140 l S
+Q
+Q
+Q
+q
+1 0 0 1 54.18898 411.5354 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 3 Tm /F2 14 Tf 17 TL (3. B. Evaluation of the original design) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 353.5354 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 42.8 Tm /F1 9.2 Tf 13 TL (The original hard real-time train-control design remains necessary because driverless operation cannot depend on) Tj T* (unpredictable desktop scheduling or cloud response. However, it must be upgraded to a certified safety platform with) Tj T* (independent monitoring and fault containment. The radio link is useful for supervision and coordination, but local train) Tj T* (safety functions must continue safely if the link is interrupted.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 308.5354 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 29.8 Tm /F1 9.2 Tf 13 TL (The clustered control-room design remains suitable, but it needs secure gateways and carefully controlled interfaces to) Tj T* (cloud services. A public cloud can provide scalable analytics, but it should not be trusted as the only source of) Tj T* (safety-critical control decisions. Passenger apps also create additional privacy and authentication risks.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 281.5354 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 3 Tm /F2 14 Tf 17 TL (4. C. Adaptation / revised design) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 89.53543 cm
+q
+.862745 .901961 .945098 rg
+n 0 186 490.3937 -18 re f*
+.090196 .211765 .364706 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 172 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Area) Tj T* ET
+Q
+Q
+q
+1 0 0 1 107.0472 172 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Revised design) Tj T* ET
+Q
+Q
+0 0 0 rg
+q
+1 0 0 1 5 154 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Driverless train) Tj T* ET
+Q
+Q
+q
+1 0 0 1 107.0472 144 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 12 Tm /F1 8 Tf 10 TL (Certified hard RTOS with partitioning, independent safety monitor, redundant sensing/actuation paths) Tj T* (where required, watchdogs and verified fail-safe behaviour.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 116 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 12 Tm /F1 8 Tf 10 TL (On-board software) Tj T* (separation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 107.0472 116 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 12 Tm /F1 8 Tf 10 TL (Use a hypervisor or hardware partitioning to isolate safety-critical control from infotainment, passenger) Tj T* (displays and non-critical applications.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 98 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Radio communication) Tj T* ET
+Q
+Q
+q
+1 0 0 1 107.0472 88 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 12 Tm /F1 8 Tf 10 TL (Authenticated and encrypted channels, replay protection, network segmentation and safe local behaviour) Tj T* (during loss of communication.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 70 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Control room) Tj T* ET
+Q
+Q
+q
+1 0 0 1 107.0472 60 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 12 Tm /F1 8 Tf 10 TL (Retain a clustered server architecture with replicated databases, audited access and tested disaster) Tj T* (recovery.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 42 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Mobile ticketing) Tj T* ET
+Q
+Q
+q
+1 0 0 1 107.0472 32 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 12 Tm /F1 8 Tf 10 TL (Use a mobile app with OS sandboxing, secure credential storage, strong authentication and minimal local) Tj T* (passenger data.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 14 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Cloud analytics) Tj T* ET
+Q
+Q
+q
+1 0 0 1 107.0472 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 12 Tm /F1 8 Tf 10 TL (Use isolated tenants, encryption in transit and at rest, role-based access, audit logs, backup and) Tj T* (data-retention controls.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.666667 .717647 .768627 RG
+.35 w
+n 0 186 m 490.3937 186 l S
+n 0 0 m 490.3937 0 l S
+n 0 0 m 0 186 l S
+n 490.3937 0 m 490.3937 186 l S
+n 0 168 m 490.3937 168 l S
+n 0 140 m 490.3937 140 l S
+n 0 112 m 490.3937 112 l S
+n 0 84 m 490.3937 84 l S
+n 0 56 m 490.3937 56 l S
+n 0 28 m 490.3937 28 l S
+n 102.0472 0 m 102.0472 186 l S
+Q
+Q
+Q
+q
+1 0 0 1 54.18898 62.53543 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 3 Tm /F2 14 Tf 17 TL (5. D. Evidence-based defence) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+endstream
+endobj
+67 0 obj
+<<
+/Length 230
+>>
+stream
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 115.973 706.5594 Tm
+(S Monica) Tj
+T*
+ET
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 282.285 706.5594 Tm
+(1972260026) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+xref
+0 68
+0000000000 65535 f 
+0000000015 00000 n 
+0000000054 00000 n 
+0000000176 00000 n 
+0000000242 00000 n 
+0000000441 00000 n 
+0000000474 00000 n 
+0000000528 00000 n 
+0000000635 00000 n 
+0000000747 00000 n 
+0000000947 00000 n 
+0000001466 00000 n 
+0000001515 00000 n 
+0000001600 00000 n 
+0000001658 00000 n 
+0000001766 00000 n 
+0000007829 00000 n 
+0000008111 00000 n 
+0000008313 00000 n 
+0000008347 00000 n 
+0000008415 00000 n 
+0000008523 00000 n 
+0000008636 00000 n 
+0000008742 00000 n 
+0000008944 00000 n 
+0000010954 00000 n 
+0000011004 00000 n 
+0000011102 00000 n 
+0000011210 00000 n 
+0000019995 00000 n 
+0000020277 00000 n 
+0000020479 00000 n 
+0000020513 00000 n 
+0000020581 00000 n 
+0000020689 00000 n 
+0000020802 00000 n 
+0000020908 00000 n 
+0000021110 00000 n 
+0000023259 00000 n 
+0000023309 00000 n 
+0000023408 00000 n 
+0000023516 00000 n 
+0000028611 00000 n 
+0000028893 00000 n 
+0000029095 00000 n 
+0000029129 00000 n 
+0000029186 00000 n 
+0000029294 00000 n 
+0000029407 00000 n 
+0000029609 00000 n 
+0000030763 00000 n 
+0000030813 00000 n 
+0000030912 00000 n 
+0000031020 00000 n 
+0000039136 00000 n 
+0000039418 00000 n 
+0000039620 00000 n 
+0000039654 00000 n 
+0000039722 00000 n 
+0000039830 00000 n 
+0000039943 00000 n 
+0000040021 00000 n 
+0000040223 00000 n 
+0000042195 00000 n 
+0000042245 00000 n 
+0000042331 00000 n 
+0000042439 00000 n 
+0000050896 00000 n 
+trailer
+<<
+/Size 68
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+51178
+%%EOF
